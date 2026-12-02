@@ -1,0 +1,1 @@
+export {vpcId} from './network';
